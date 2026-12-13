@@ -1,0 +1,21 @@
+phrase,intent
+how to brew oolong tea,informational
+what is matcha,informational
+green tea health benefits,informational
+caffeine in black tea,informational
+oolong tea history,informational
+brewleaf login,navigational
+steepwell official website,navigational
+contact brewleaf,navigational
+about us,navigational
+my account,navigational
+best teapot for loose leaf,commercial
+matcha brand reviews,commercial
+sencha vs matcha,commercial
+top rated tea infusers,commercial
+coffee alternatives,commercial
+buy green tea online,transactional
+matcha powder price,transactional
+tea subscription box,transactional
+order oolong tea,transactional
+discount teapots,transactional

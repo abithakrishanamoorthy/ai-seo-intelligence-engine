@@ -1,10 +1,9 @@
-FROM eclipse-temurin:21-jdk AS build
+FROM maven:3.9-eclipse-temurin-21 AS build
 WORKDIR /app
-COPY .mvn .mvn
-COPY mvnw pom.xml ./
-RUN chmod +x mvnw && ./mvnw -q -B dependency:go-offline
+COPY pom.xml maven-mirror.xml ./
+RUN mvn -q -B -s maven-mirror.xml dependency:go-offline
 COPY src src
-RUN ./mvnw -q -B package -DskipTests
+RUN mvn -q -B -s maven-mirror.xml package -DskipTests
 
 # the Playwright image ships Java, Chromium and its system libraries
 FROM mcr.microsoft.com/playwright/java:v1.55.0-noble

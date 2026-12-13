@@ -1,0 +1,20 @@
+{
+  "request": {
+    "method": "POST",
+    "path": "/api/analyses",
+    "body": {
+      "targetUrl": "http://localhost:8001",
+      "competitorUrl": "http://localhost:8002",
+      "volumes": {
+        "buy green tea online": 1900,
+        "matcha powder": 900,
+        "monthly tea subscription box": 480,
+        "best teapots compared": 320,
+        "brew oolong tea": 260
+      }
+    }
+  },
+  "response": {
+    "id": "14839fac-5628-47ab-87e5-fc73eb3c61d0"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "url": "http://localhost:8001/",
+  "status": 200,
+  "redirectedTo": null,
+  "depth": 0,
+  "title": "BrewLeaf Tea Shop - Loose Leaf Green and Black Tea",
+  "metaDescription": "BrewLeaf sells loose leaf green tea and black tea from small gardens, with simple brewing advice.",
+  "canonical": "",
+  "robots": "",
+  "headings": [
+    {
+      "level": 1,
+      "text": "Loose leaf tea from small gardens"
+    },
+    {
+      "level": 2,
+      "text": "Fresh tea, clearly described"
+    },
+    {
+      "level": 2,
+      "text": "What we sell"
+    }
+  ],
+  "images": [
+    {
+      "src": "http://localhost:8001/shop.jpg",
+      "alt": null
+    },
+    {
+      "src": "http://localhost:8001/leaves.jpg",
+      "alt": "Loose tea leaves on a tray"
+    }
+  ],
+  "links": [
+    "http://localhost:8001/",
+    "http://localhost:8001/green-tea.html",
+    "http://localhost:8001/black-tea.html",
+    "http://localhost:8001/about.html",
+    "http://localhost:8001/offers.html",
+    "... 2 more"
+  ],
+  "text": "Loose leaf tea from small gardens.\nFresh tea, clearly described.\nBrewLeaf is a small tea shop selling loose leaf green tea and black tea. We describe how each t...",
+  "rendered": false
+}

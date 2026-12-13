@@ -1,0 +1,114 @@
+{
+  "info": {
+    "name": "SEO Intelligence",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "base",
+      "value": "http://localhost:8080/api"
+    },
+    {
+      "key": "id",
+      "value": ""
+    }
+  ],
+  "item": [
+    {
+      "name": "Start analysis",
+      "request": {
+        "method": "POST",
+        "url": "{{base}}/analyses",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"targetUrl\": \"http://localhost:8001\",\n  \"competitorUrl\": \"http://localhost:8002\",\n  \"volumes\": {\n    \"matcha powder\": 900\n  }\n}"
+        }
+      }
+    },
+    {
+      "name": "History",
+      "request": {
+        "method": "GET",
+        "url": "{{base}}/analyses"
+      }
+    },
+    {
+      "name": "Get analysis",
+      "request": {
+        "method": "GET",
+        "url": "{{base}}/analyses/{{id}}"
+      }
+    },
+    {
+      "name": "Change issue status",
+      "request": {
+        "method": "PUT",
+        "url": "{{base}}/analyses/{{id}}/issues",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"key\": \"<issue key>\",\n  \"status\": \"fixed\"\n}"
+        }
+      }
+    },
+    {
+      "name": "Change weights",
+      "request": {
+        "method": "PUT",
+        "url": "{{base}}/analyses/{{id}}/weights",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"intentValues\": {\n    \"transactional\": 1,\n    \"commercial\": 0.8,\n    \"informational\": 0.5,\n    \"navigational\": 0.3\n  }\n}"
+        }
+      }
+    },
+    {
+      "name": "Generate brief",
+      "request": {
+        "method": "POST",
+        "url": "{{base}}/analyses/{{id}}/recommendations/0/brief"
+      }
+    },
+    {
+      "name": "Check a draft",
+      "request": {
+        "method": "POST",
+        "url": "{{base}}/evaluate",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"title\": \"Green tea\",\n  \"text\": \"# Brewing\\nUse cooler water.\",\n  \"keywords\": [\n    \"green tea\"\n  ],\n  \"intent\": \"informational\"\n}"
+        }
+      }
+    },
+    {
+      "name": "Report",
+      "request": {
+        "method": "GET",
+        "url": "{{base}}/analyses/{{id}}/report"
+      }
+    }
+  ]
+}

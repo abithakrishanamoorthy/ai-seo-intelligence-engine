@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <rect width="1200" height="280" rx="12" fill="#0f172a"/>
+  <rect x="0" y="262" width="1200" height="18" fill="#4f46e5"/>
+  <text x="60" y="100" font-size="46" font-weight="700" fill="#ffffff">SEO Intelligence Engine</text>
+  <text x="60" y="142" font-size="22" fill="#cbd5e1">Audit a website. Find what a competitor covers better. Fix what matters most.</text>
+  <g font-size="17" fill="#e0e7ff">
+    <g fill="#1e293b" stroke="#6366f1">
+      <rect x="60" y="185" width="140" height="42" rx="8"/><rect x="250" y="185" width="140" height="42" rx="8"/>
+      <rect x="440" y="185" width="190" height="42" rx="8"/><rect x="680" y="185" width="170" height="42" rx="8"/>
+      <rect x="900" y="185" width="240" height="42" rx="8"/>
+    </g>
+    <g text-anchor="middle">
+      <text x="130" y="212">Crawl</text><text x="320" y="212">Audit</text><text x="535" y="212">Semantic gap</text>
+      <text x="765" y="212">Prioritise</text><text x="1020" y="212">Guarded AI briefs</text>
+    </g>
+    <g stroke="#64748b" stroke-width="2"><path d="M208 206h34M398 206h34M638 206h34M858 206h34"/></g>
+  </g>
+</svg>

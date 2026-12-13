@@ -1,0 +1,7 @@
+{
+  "_id": "http://localhost:8001/|broken_link|http://localhost:8001/|Links to http://localhost:8001/old-catalogue.html (status 404)",
+  "target": "http://localhost:8001/",
+  "key": "broken_link|http://localhost:8001/|Links to http://localhost:8001/old-catalogue.html (status 404)",
+  "status": "fixed",
+  "_class": "com.seo.repo.MongoStore$IssueStatus"
+}

@@ -1,0 +1,87 @@
+[
+  {
+    "type": "broken_link",
+    "url": "http://localhost:8001/",
+    "detail": "Links to http://localhost:8001/old-catalogue.html (status 404)",
+    "severity": 5,
+    "effort": 1,
+    "factors": {
+      "confidence": 1.0,
+      "effort": 1,
+      "impact": 90.0,
+      "basis": "severity 5/5, page importance 1.0, commercial page"
+    },
+    "key": "broken_link|http://localhost:8001/|Links to http://localhost:8001/old-catalogue.html (status 404)",
+    "priority": 90.0,
+    "status": "open",
+    "why": "Visitors and crawlers hit a dead end, losing the visit and link value."
+  },
+  {
+    "type": "noindex",
+    "url": "http://localhost:8001/offers.html",
+    "detail": "Meta robots tells search engines not to index this page",
+    "severity": 4,
+    "effort": 1,
+    "factors": {
+      "confidence": 1.0,
+      "effort": 1,
+      "impact": 55.04,
+      "basis": "severity 4/5, page importance 0.48, transactional page"
+    },
+    "key": "noindex|http://localhost:8001/offers.html|Meta robots tells search engines not to index this page",
+    "priority": 55.04,
+    "status": "open",
+    "why": "This page cannot appear in search results at all."
+  },
+  {
+    "type": "blocked_by_robots",
+    "url": "http://localhost:8001/",
+    "detail": "Links to http://localhost:8001/private/stock.html which robots.txt blocks",
+    "severity": 3,
+    "effort": 1,
+    "factors": {
+      "confidence": 1.0,
+      "effort": 1,
+      "impact": 54.0,
+      "basis": "severity 3/5, page importance 1.0, commercial page"
+    },
+    "key": "blocked_by_robots|http://localhost:8001/|Links to http://localhost:8001/private/stock.html which robots.txt blocks",
+    "priority": 54.0,
+    "status": "open",
+    "why": "Search engines cannot read a page your own site links to."
+  },
+  {
+    "type": "missing_description",
+    "url": "http://localhost:8001/green-tea.html",
+    "detail": "No meta description",
+    "severity": 3,
+    "effort": 1,
+    "factors": {
+      "confidence": 1.0,
+      "effort": 1,
+      "impact": 47.52,
+      "basis": "severity 3/5, page importance 0.8, commercial page"
+    },
+    "key": "missing_description|http://localhost:8001/green-tea.html|No meta description",
+    "priority": 47.52,
+    "status": "open",
+    "why": "Search engines pick their own snippet, which usually earns fewer clicks."
+  },
+  {
+    "type": "missing_h1",
+    "url": "http://localhost:8001/about.html",
+    "detail": "No H1 heading",
+    "severity": 4,
+    "effort": 1,
+    "factors": {
+      "confidence": 1.0,
+      "effort": 1,
+      "impact": 45.76,
+      "basis": "severity 4/5, page importance 0.8, navigational page"
+    },
+    "key": "missing_h1|http://localhost:8001/about.html|No H1 heading",
+    "priority": 45.76,
+    "status": "open",
+    "why": "The page does not state its topic to readers or crawlers."
+  }
+]

@@ -1,0 +1,44 @@
+{
+  "request": {
+    "method": "POST",
+    "path": "/api/evaluate",
+    "body": {
+      "title": "Green tea",
+      "keywords": [
+        "green tea"
+      ],
+      "intent": "transactional",
+      "text": "# Green tea\nBuy green tea because our green tea is the green tea for green tea fans. Buy green tea because our green tea is the green tea for green tea fans. Buy green tea because our green tea is the green tea for green tea fans. "
+    }
+  },
+  "response": {
+    "quality": {
+      "relevance": 39,
+      "intent": 63,
+      "readability": 100,
+      "coverage": 100,
+      "overall": 76,
+      "reasons": {
+        "relevance": "Similarity between the page and its target keywords.",
+        "intent": "Page reads as commercial; target intent is transactional.",
+        "readability": "Flesch reading ease 96 (60+ is plain English).",
+        "coverage": "All target keywords are addressed."
+      }
+    },
+    "guardrails": {
+      "passed": false,
+      "checks": {
+        "repetition": [
+          "Repetitive sentence: 'Buy green tea because our green tea is the green tea for green tea fans.' and 'Buy green tea because our green tea is the green tea for green tea fans.' say the same thing.",
+          "Repetitive sentence: 'Buy green tea because our green tea is the green tea for green tea fans.' and 'Buy green tea because our green tea is the green tea for green tea fans.' say the same thing.",
+          "Repetitive sentence: 'Buy green tea because our green tea is the green tea for green tea fans.' and 'Buy green tea because our green tea is the green tea for green tea fans.' say the same thing."
+        ],
+        "relevance": [],
+        "stuffing": [
+          "Keyword stuffing: 'green tea' used 13 times (55.3% of words)."
+        ],
+        "copying": []
+      }
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "topic": "Matcha Powder",
+  "brief": {
+    "title": "Matcha Powder Guide & Teaware Shop | BrewLeaf",
+    "metaDescription": "Explore premium Japanese ceremonial green tea, bamboo whisks, and latte supplies at BrewLeaf. Shop authentic teaware and enjoy fresh tea today.",
+    "h1": "Authentic Japanese Matcha and Teaware Collection",
+    "introduction": "Explore our curated selection of stone-ground matcha powder sourced from premier Japanese tea estates. Whether preparing a morning cup with a bamboo chasen or frothing milk for an afternoon drink, find the tools and tea you need right here.",
+    "outline": [
+      {
+        "heading": "Ordering First-Harvest Ceremonial Matcha",
+        "summary": "Discover vibrant green tea milled from young spring leaves, offering naturally sweet flavor and rich umami without astringency. Our ceremonial tins are packed fresh at the farm to ensure bright color and delicate aroma for daily bowl preparation. Detailed product profiles help shoppers choose the right container size for personal use."
+      },
+      {
+        "heading": "Traditional Matcha Whisk and Ceramic Bowl Sets",
+        "summary": "Master the art of frothing tea with handcrafted bamboo tools and wide-rimmed pottery designed for whisking. Each kit includes a multi-prong chasen, a matching scoop, and a glazed chawan that retains heat during preparation. These durable accessories give home brewers the proper foundation for authentic tea rituals."
+      },
+      {
+        "heading": "Guide to Crafting a Creamy Matcha Latte",
+        "summary": "Learn how to dissolve finely ground leaves in warm water before folding in textured milk for a balanced cafe drink. We share recommended temperature ranges and whisking techniques that prevent clumping and preserve natural sweetness. Explore serving ideas with dairy, oat, or soy alternatives alongside light natural sweeteners."
+      },
+      {
+        "heading": "Choosing Between Ceremonial and Culinary Matcha",
+        "summary": "Understand the key distinctions between delicate sipping teas and robust varieties meant for baking, blending, and cooking. Ceremonial leaves offer nuanced flavor for water-based sipping, while culinary selections feature stronger notes that cut through sugar and butter. Select the right tier to match your kitchen projects without overspending."
+      }
+    ],
+    "questions": [
+      "What is the difference between ceremonial and culinary matcha?",
+      "How do I clean and maintain a bamboo matcha whisk?",
+      "What is the ideal water temperature for whisking matcha?"
+    ],
+    "internalLinks": [
+      "http://localhost:8001/green-tea.html",
+      "http://localhost:8001/gift-boxes.html",
+      "http://localhost:8001/offers.html"
+    ]
+  },
+  "guardrails": {
+    "passed": true,
+    "checks": {
+      "repetition": [],
+      "relevance": [],
+      "stuffing": [],
+      "copying": []
+    }
+  },
+  "attempts": 2,
+  "status": "passed"
+}

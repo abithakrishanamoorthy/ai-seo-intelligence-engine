@@ -1,0 +1,167 @@
+{
+  "gapKeywords": [
+    {
+      "keyword": "best teapots compared",
+      "cluster": 0,
+      "intent": "commercial",
+      "intentConfidence": 0.9,
+      "volume": 320,
+      "targetCoverage": 0.527,
+      "targetUrl": "http://localhost:8001/green-tea.html",
+      "competitorCoverage": 1.0,
+      "competitorUrl": "http://localhost:8002/teapots.html",
+      "status": "weak"
+    },
+    {
+      "keyword": "brew oolong tea",
+      "cluster": 0,
+      "intent": "informational",
+      "intentConfidence": 0.8,
+      "volume": 260,
+      "targetCoverage": 0.721,
+      "targetUrl": "http://localhost:8001/black-tea.html",
+      "competitorCoverage": 1.0,
+      "competitorUrl": "http://localhost:8002/oolong.html",
+      "status": "weak"
+    },
+    {
+      "keyword": "buy green tea online",
+      "cluster": 0,
+      "intent": "transactional",
+      "intentConfidence": 0.9,
+      "volume": 1900,
+      "targetCoverage": 0.776,
+      "targetUrl": "http://localhost:8001/green-tea.html",
+      "competitorCoverage": 1.0,
+      "competitorUrl": "http://localhost:8002/green-tea.html",
+      "status": "weak"
+    },
+    {
+      "keyword": "buy loose leaf green",
+      "cluster": 0,
+      "intent": "transactional",
+      "intentConfidence": 0.9,
+      "volume": null,
+      "targetCoverage": 0.734,
+      "targetUrl": "http://localhost:8001/green-tea.html",
+      "competitorCoverage": 0.868,
+      "competitorUrl": "http://localhost:8002/green-tea.html",
+      "status": "weak"
+    },
+    {
+      "keyword": "cast iron",
+      "cluster": 1,
+      "intent": "commercial",
+      "intentConfidence": 0.8,
+      "volume": null,
+      "targetCoverage": 0.205,
+      "targetUrl": "http://localhost:8001/black-tea.html",
+      "competitorCoverage": 0.821,
+      "competitorUrl": "http://localhost:8002/teapots.html",
+      "status": "missing"
+    },
+    {
+      "keyword": "cast iron teapot review",
+      "cluster": 0,
+      "intent": "commercial",
+      "intentConfidence": 0.9,
+      "volume": null,
+      "targetCoverage": 0.364,
+      "targetUrl": "http://localhost:8001/black-tea.html",
+      "competitorCoverage": 1.0,
+      "competitorUrl": "http://localhost:8002/teapots.html",
+      "status": "missing"
+    },
+    {
+      "keyword": "ceremonial matcha powder",
+      "cluster": 1,
+      "intent": "transactional",
+      "intentConfidence": 0.8,
+      "volume": null,
+      "targetCoverage": 0.274,
+      "targetUrl": "http://localhost:8001/black-tea.html",
+      "competitorCoverage": 1.0,
+      "competitorUrl": "http://localhost:8002/matcha.html",
+      "status": "missing"
+    },
+    {
+      "keyword": "glass and clay",
+      "cluster": 1,
+      "intent": "informational",
+      "intentConfidence": 0.55,
+      "volume": null,
+      "targetCoverage": 0.311,
+      "targetUrl": "http://localhost:8001/black-tea.html",
+      "competitorCoverage": 0.72,
+      "competitorUrl": "http://localhost:8002/teapots.html",
+      "status": "missing"
+    }
+  ],
+  "recommendations": [
+    {
+      "action": "new_page",
+      "title": "Matcha Powder",
+      "url": "/matcha-powder",
+      "intent": "commercial",
+      "keywords": [
+        "matcha powder"
+      ],
+      "targetCoverage": 0.376,
+      "competitorCoverage": 1.0,
+      "volume": 900,
+      "competitorUrl": "http://localhost:8002/matcha.html",
+      "why": "The competitor covers 'matcha powder' at 100% similarity against your 38% across 1 related commercial keyword(s). No existing page is close enough, so this needs its own page.",
+      "priority": 20.43,
+      "factors": {
+        "confidence": 0.85,
+        "effort": 3,
+        "impact": 72.09,
+        "basis": "intent value 0.8, demand 0.9 (imported volume), coverage gap 0.62"
+      }
+    },
+    {
+      "action": "new_page",
+      "title": "Best Teapots Compared",
+      "url": "/best-teapots-compared",
+      "intent": "commercial",
+      "keywords": [
+        "best teapots compared",
+        "cast iron teapot review"
+      ],
+      "targetCoverage": 0.446,
+      "competitorCoverage": 1.0,
+      "volume": 320,
+      "competitorUrl": "http://localhost:8002/teapots.html",
+      "why": "The competitor covers 'best teapots compared' at 100% similarity against your 45% across 2 related commercial keyword(s). No existing page is close enough, so this needs its own page.",
+      "priority": 17.33,
+      "factors": {
+        "confidence": 0.85,
+        "effort": 3,
+        "impact": 61.15,
+        "basis": "intent value 0.8, demand 0.76 (imported volume), coverage gap 0.55"
+      }
+    },
+    {
+      "action": "expand_page",
+      "title": "Buy Green Tea Online",
+      "url": "http://localhost:8001/green-tea.html",
+      "intent": "transactional",
+      "keywords": [
+        "buy green tea online",
+        "buy loose leaf green"
+      ],
+      "targetCoverage": 0.755,
+      "competitorCoverage": 0.934,
+      "volume": 1900,
+      "competitorUrl": "http://localhost:8002/green-tea.html",
+      "why": "The competitor covers 'buy green tea online' at 93% similarity against your 76% across 2 related transactional keyword(s). Your page http://localhost:8001/green-tea.html already touches the topic, so expanding it avoids two pages competing for the same query.",
+      "priority": 17.0,
+      "factors": {
+        "confidence": 0.85,
+        "effort": 2,
+        "impact": 40.0,
+        "basis": "intent value 1.0, demand 1.0 (imported volume), coverage gap 0.2"
+      }
+    }
+  ]
+}

@@ -1,0 +1,207 @@
+{
+  "_id": "14839fac-5628-47ab-87e5-fc73eb3c61d0",
+  "createdAt": "2026-12-13T06:22:18.248000",
+  "status": "done",
+  "stage": "done",
+  "targetUrl": "http://localhost:8001/",
+  "competitorUrl": "http://localhost:8002/",
+  "health": 52,
+  "pages": [
+    {
+      "url": "http://localhost:8001/",
+      "status": 200,
+      "depth": 0,
+      "title": "BrewLeaf Tea Shop - Loose Leaf Green and Black Tea",
+      "metaDescription": "BrewLeaf sells loose leaf green tea and black tea from small gardens, with simple brewing advice.",
+      "canonical": "",
+      "robots": "",
+      "headings": [
+        {
+          "level": 1,
+          "text": "Loose leaf tea from small gardens"
+        },
+        "... 2 more"
+      ],
+      "images": [
+        {
+          "src": "http://localhost:8001/shop.jpg"
+        },
+        "... 1 more"
+      ],
+      "links": [
+        "http://localhost:8001/",
+        "... 6 more"
+      ],
+      "text": "Loose leaf tea from small gardens.\nFresh tea, clearly described.\nBrewLeaf is a small tea shop sellin...",
+      "rendered": false
+    },
+    "... 6 more"
+  ],
+  "competitorPages": [
+    {
+      "url": "http://localhost:8002/",
+      "status": 200,
+      "depth": 0,
+      "title": "Steepwell Tea Co - Matcha, Oolong and Teaware",
+      "metaDescription": "Steepwell sells matcha, oolong, green tea and teaware online with a monthly subscription box.",
+      "canonical": "",
+      "robots": "",
+      "headings": [
+        {
+          "level": 1,
+          "text": "Steepwell Tea Co"
+        },
+        "... 1 more"
+      ],
+      "images": [],
+      "links": [
+        "http://localhost:8002/",
+        "... 5 more"
+      ],
+      "text": "Steepwell Tea Co.\nTea and teaware.\nShop matcha powder, oolong tea, green tea and teapots, or join th...",
+      "rendered": false
+    },
+    "... 5 more"
+  ],
+  "issues": [
+    {
+      "key": "broken_link|http://localhost:8001/|Links to http://localhost:8001/old-catalogue.html (status 404)",
+      "type": "broken_link",
+      "url": "http://localhost:8001/",
+      "detail": "Links to http://localhost:8001/old-catalogue.html (status 404)",
+      "severity": 5,
+      "effort": 1,
+      "status": "fixed",
+      "priority": 90.0,
+      "factors": {
+        "confidence": 1.0,
+        "effort": 1,
+        "impact": 90.0,
+        "basis": "severity 5/5, page importance 1.0, commercial page"
+      },
+      "why": "Visitors and crawlers hit a dead end, losing the visit and link value."
+    },
+    "... 17 more"
+  ],
+  "keywords": [
+    {
+      "keyword": "best teapots compared",
+      "cluster": 0,
+      "intent": "commercial",
+      "intentConfidence": 0.9,
+      "volume": 320,
+      "targetCoverage": 0.527,
+      "targetUrl": "http://localhost:8001/green-tea.html",
+      "competitorCoverage": 1.0,
+      "competitorUrl": "http://localhost:8002/teapots.html",
+      "status": "weak"
+    },
+    "... 43 more"
+  ],
+  "clusters": [
+    {
+      "id": 0,
+      "label": "green and black tea",
+      "keywords": [
+        "best teapots compared",
+        "... 31 more"
+      ]
+    },
+    "... 1 more"
+  ],
+  "recommendations": [
+    {
+      "action": "new_page",
+      "title": "Matcha Powder",
+      "url": "/matcha-powder",
+      "intent": "commercial",
+      "keywords": [
+        "matcha powder"
+      ],
+      "targetCoverage": 0.376,
+      "competitorCoverage": 1.0,
+      "volume": 900,
+      "competitorUrl": "http://localhost:8002/matcha.html",
+      "why": "The competitor covers 'matcha powder' at 100% similarity against your 38% across 1 related commercia...",
+      "priority": 20.43,
+      "factors": {
+        "confidence": 0.85,
+        "effort": 3,
+        "impact": 72.09,
+        "basis": "intent value 0.8, demand 0.9 (imported volume), coverage gap 0.62"
+      },
+      "brief": {
+        "brief": {
+          "title": "Matcha Powder Guide & Teaware Shop | BrewLeaf",
+          "metaDescription": "Explore premium Japanese ceremonial green tea, bamboo whisks, and latte supplies at BrewLeaf. Shop a...",
+          "h1": "Authentic Japanese Matcha and Teaware Collection",
+          "introduction": "Explore our curated selection of stone-ground matcha powder sourced from premier Japanese tea estate...",
+          "outline": [
+            {
+              "heading": "Ordering First-Harvest Ceremonial Matcha",
+              "summary": "Discover vibrant green tea milled from young spring leaves, offering naturally sweet flavor and rich..."
+            },
+            "... 3 more"
+          ],
+          "questions": [
+            "What is the difference between ceremonial and culinary matcha?",
+            "... 2 more"
+          ],
+          "internalLinks": [
+            "http://localhost:8001/green-tea.html",
+            "... 2 more"
+          ]
+        },
+        "guardrails": {
+          "passed": true,
+          "checks": {
+            "repetition": [],
+            "relevance": [],
+            "stuffing": [],
+            "copying": []
+          }
+        },
+        "attempts": 2,
+        "status": "passed"
+      }
+    },
+    "... 13 more"
+  ],
+  "links": [
+    {
+      "from": "http://localhost:8001/",
+      "to": "http://localhost:8001/gift-boxes.html",
+      "anchor": "tea gift boxes",
+      "similarity": 0.56,
+      "targetInlinks": 0,
+      "why": "Related pages (56% similar) with no link; the target has 0 inlink(s).",
+      "priority": 20.38
+    },
+    "... 1 more"
+  ],
+  "quality": [
+    {
+      "url": "http://localhost:8001/",
+      "relevance": 100,
+      "intent": 30,
+      "readability": 100,
+      "coverage": 100,
+      "overall": 82,
+      "reasons": {
+        "relevance": "Similarity between the page and its target keywords.",
+        "intent": "Page reads as transactional; target intent is commercial.",
+        "readability": "Flesch reading ease 86 (60+ is plain English).",
+        "coverage": "All target keywords are addressed."
+      }
+    },
+    "... 5 more"
+  ],
+  "intentValues": {
+    "transactional": 1.0,
+    "commercial": 0.8,
+    "informational": 0.5,
+    "navigational": 0.3
+  },
+  "pageValues": [],
+  "_class": "com.seo.model.Analysis"
+}

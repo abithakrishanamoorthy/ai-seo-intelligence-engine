@@ -1,0 +1,44 @@
+# Production stack. Only the HTTPS proxy is reachable from outside.
+services:
+  proxy:
+    image: caddy:2-alpine
+    command: caddy reverse-proxy --from ${DOMAIN:-localhost} --to web:80
+    ports: ["80:80", "443:443"]
+    volumes: [caddy_data:/data]
+    depends_on: [web]
+    restart: unless-stopped
+
+  web:
+    build: ./frontend
+    environment:
+      APP_USER: ${APP_USER:-admin}
+      APP_PASSWORD: ${APP_PASSWORD:?set APP_PASSWORD in .env}
+    depends_on: [backend]
+    restart: unless-stopped
+
+  backend:
+    build: ./backend
+    environment:
+      MONGODB_URI: ${MONGODB_URI:-mongodb://mongo:27017/seo}
+      AI_URL: http://ai-engine:8000
+      SEO_ALLOW_PRIVATE: "false"
+    depends_on: [mongo, ai-engine]
+    restart: unless-stopped
+
+  ai-engine:
+    build: ./ai-engine
+    environment:
+      GEMINI_API_KEY: ${GEMINI_API_KEY:-}
+      GEMINI_MODEL: ${GEMINI_MODEL:-gemini-3.8-flash}
+    restart: unless-stopped
+
+  mongo:
+    image: mongo:8
+    volumes:
+      - mongo_data:/data/db
+      - ./database/init-indexes.js:/docker-entrypoint-initdb.d/init-indexes.js:ro
+    restart: unless-stopped
+
+volumes:
+  mongo_data:
+  caddy_data:

@@ -80,7 +80,7 @@ export default function App() {
 
       {DEMO ? (
         <p className="card mb-4 border-indigo-300 text-sm">
-          <b>Recorded demo.</b> Real output of this application for two fictional tea shops (your site: BrewLeaf,
+          <b>For demonstration only.</b> A free, read-only recording: real output of this application for two fictional tea shops (your site: BrewLeaf,
           competitor: Steepwell), served on a laptop, hence the localhost addresses. AI briefs are drafts whose
           facts are not verified.{' '}
           <a className="text-indigo-700 underline" href="https://github.com/abithakrishanamoorthy/ai-seo-intelligence-engine">Source code</a>

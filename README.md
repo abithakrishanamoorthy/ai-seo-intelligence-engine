@@ -29,6 +29,20 @@ using semantic embeddings, and returns a **ranked action list** instead of a key
 | Built | Java crawler, audit and scoring API; Python AI service; React dashboard; MongoDB; Docker and CI |
 | Try it | [Run the demo](#installation) on two bundled fictional tea shops in one command |
 
+## Demo and cost
+
+> **The online demo is for demonstration only.** It is read-only and replays results recorded from a real run on
+> two fictional shops. It cannot analyse new websites.
+
+| Item | Cost |
+|---|---|
+| This online demo (GitHub Pages) | Free |
+| Running locally (Java, Python, React, MongoDB Community, embedding model) | Free software on your own computer |
+| AI briefs (Google Gemini API) | Free tier with rate limits; heavier use is billed by Google per usage |
+| Hosting the full application publicly | Needs a server with at least 4 GB RAM and a domain name, usually paid |
+
+Provider plans change, so check their current pricing before deploying.
+
 ## Problem statement
 A small business rarely knows whether to fix a broken link, rewrite a title or publish a new page first. Keyword
 tools add volume without direction, and unchecked AI writing produces repetitive, stuffed pages.

@@ -1,5 +1,5 @@
-import { useState } from 'react'
-import { api } from './api.js'
+import { useEffect, useState } from 'react'
+import { api, DEMO } from './api.js'
 import { short } from './views.jsx'
 
 function Guardrails({ report }) {
@@ -37,6 +37,8 @@ export default function Studio({ analysis, onBrief }) {
   const [draft, setDraft] = useState({ title: '', keywords: '', intent: 'informational', text: '' })
   const [result, setResult] = useState(null)
 
+  useEffect(() => { if (DEMO) api.sampleDraft().then(setDraft) }, [])
+
   const guard = async (key, action) => {
     setBusy(key)
     setError('')
@@ -59,9 +61,9 @@ export default function Studio({ analysis, onBrief }) {
         <div key={`${analysis.id}-${i}`} className="card">
           <div className="flex items-center justify-between gap-2">
             <p className="font-medium">{r.title} <span className="badge">{r.intent}</span></p>
-            <button className="btn" disabled={busy !== null} onClick={() => guard(i, async () => onBrief(await api.brief(analysis.id, i)))}>
+            {!DEMO && <button className="btn" disabled={busy !== null} onClick={() => guard(i, async () => onBrief(await api.brief(analysis.id, i)))}>
               {busy === i ? 'Writing…' : r.brief ? 'Regenerate' : 'Generate brief'}
-            </button>
+            </button>}
           </div>
           {r.brief && <Brief result={r.brief} />}
         </div>

@@ -15,6 +15,8 @@
 A full-stack application that crawls a website, audits its technical SEO, compares its content with a competitor
 using semantic embeddings, and returns a **ranked action list** instead of a keyword dump.
 
+**[Open the live demo](https://abithakrishanamoorthy.github.io/ai-seo-intelligence-engine/)** (read-only, recorded from a real run)
+
 ![Demo of the dashboard](demo/demo.gif)
 
 ## At a glance

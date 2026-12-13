@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react'
 import { Bar, BarChart, CartesianGrid, Line, LineChart, ResponsiveContainer, Tooltip, XAxis, YAxis } from 'recharts'
-import { api } from './api.js'
+import { api, reportUrl } from './api.js'
 
 export const short = (url) => (url || '').replace(/^https?:\/\/[^/]+/, '') || '/'
 const pct = (v) => `${Math.round(v * 100)}%`
@@ -63,7 +63,7 @@ export function Overview({ analysis, onWeights }) {
         <Chart title="Keywords by search intent" data={tally(analysis.keywords, 'intent')} />
       </div>
       <Weights key={analysis.id} analysis={analysis} onSave={onWeights} />
-      <a className="btn inline-block" href={`/api/analyses/${analysis.id}/report`} download="seo-audit-report.md">Download report</a>
+      <a className="btn inline-block" href={reportUrl(analysis.id)} target="_blank" rel="noreferrer" download="seo-audit-report.md">Download report</a>
     </div>
   )
 }

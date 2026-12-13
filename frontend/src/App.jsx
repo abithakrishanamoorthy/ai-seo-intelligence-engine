@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react'
-import { api } from './api.js'
+import { api, DEMO } from './api.js'
 import { Overview, Issues, Keywords, Gap, Links, History } from './views.jsx'
 import Studio from './Studio.jsx'
 
@@ -44,6 +44,8 @@ export default function App() {
     return () => { stopped = true; clearTimeout(timer) }
   }, [runningId])
 
+  useEffect(() => { if (DEMO) api.get().then(setAnalysis) }, [])
+
   const run = async (event) => {
     event.preventDefault()
     setError('')
@@ -76,6 +78,14 @@ export default function App() {
         <p className="text-sm text-slate-600">Audit a site, find what a competitor covers better, and fix what matters most.</p>
       </header>
 
+      {DEMO ? (
+        <p className="card mb-4 border-indigo-300 text-sm">
+          <b>Recorded demo.</b> Real output of this application for two fictional tea shops (your site: BrewLeaf,
+          competitor: Steepwell), served on a laptop, hence the localhost addresses. AI briefs are drafts whose
+          facts are not verified.{' '}
+          <a className="text-indigo-700 underline" href="https://github.com/abithakrishanamoorthy/ai-seo-intelligence-engine">Source code</a>
+        </p>
+      ) : (
       <form onSubmit={run} className="card mb-4 flex flex-wrap items-center gap-2">
         <input className="input min-w-64 flex-1" placeholder="Your website, e.g. https://example.com" required {...field('targetUrl')} />
         <input className="input min-w-64 flex-1" placeholder="Competitor website (optional)" {...field('competitorUrl')} />
@@ -85,6 +95,7 @@ export default function App() {
         </label>
         <button className="btn" disabled={!!runningId}>{runningId ? 'Analysing…' : 'Analyse'}</button>
       </form>
+      )}
 
       {error && <p className="card mb-4 border-red-300 text-red-700">{error}</p>}
       {analysis?.status === 'running' && <p className="card mb-4">Working: {analysis.stage}…</p>}
